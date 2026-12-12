@@ -1,31 +1,115 @@
-# Hi, I'm Preethi Nagarajan 👋
+<div align="center">
 
-🎓 B.Tech Artificial Intelligence and Data Science Student
+# PREETHI NAGARAJAN
 
-💻 Aspiring Software Development Engineer (SDE)
+### ASPIRING SOFTWARE DEVELOPMENT ENGINEER
 
-### 👩‍💻 About Me
-- Currently learning Java and Data Structures & Algorithms.
-- Interested in Software Development and Backend Engineering.
-- Practicing problem-solving through LeetCode.
-- Building projects to improve my development skills.
-- Passionate about learning new technologies.
+**AI & DATA SCIENCE | JAVA | DSA | BACKEND ENGINEERING**
 
-### 🛠️ Technical Skills
-- **Programming:** Java, Python, C, C++
-- **Web Technologies:** HTML, CSS, JavaScript
-- **Backend:** Spring Boot (Learning)
-- **Tools:** Git, GitHub, VS Code
+![Profile](https://img.shields.io/badge/ENGINEERING_PORTFOLIO-0B1220?style=for-the-badge)
+![Java](https://img.shields.io/badge/JAVA-243B55?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-365F82?style=for-the-badge&logo=python&logoColor=white)
 
-### 🎯 Current Goals
-- Master Data Structures and Algorithms.
-- Strengthen Core Computer Science fundamentals.
-- Build real-world software projects.
-- Become a skilled Software Development Engineer.
+[GitHub](https://github.com/preethi07nagarajan-svg) • [LinkedIn](https://www.linkedin.com/in/preethi-webdev/)
 
-### 📫 Connect With Me
-- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/preethi-webdev?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- GitHub: [My GitHub Profile](https://github.com/preethi07nagarajan-svg)
+</div>
 
 ---
-⭐ Thanks for visiting my profile!
+
+![About](https://img.shields.io/badge/01-ENGINEERING_PROFILE-17243A?style=for-the-badge)
+
+## About Me
+
+I'm **Preethi Nagarajan**, a B.Tech Artificial Intelligence and Data Science student passionate about software engineering, problem-solving and backend development.
+
+- Building strong programming fundamentals with Java.
+- Practicing Data Structures and Algorithms.
+- Solving coding challenges on LeetCode.
+- Exploring Spring Boot and backend development.
+- Developing practical software projects.
+- Learning system design and core computer science concepts.
+
+---
+
+![Skills](https://img.shields.io/badge/02-TECHNICAL_EXPERTISE-17243A?style=for-the-badge)
+
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Programming | Java, Python, C, C++ |
+| Frontend | HTML, CSS, JavaScript, React |
+| Backend | Spring Boot (Learning), FastAPI |
+| Tools | Git, GitHub, VS Code |
+| Core Concepts | OOP, DSA, Problem Solving |
+
+---
+
+![Projects](https://img.shields.io/badge/03-SELECTED_PROJECTS-17243A?style=for-the-badge)
+
+## Engineering Projects
+
+### 01. LogForge
+**Universal Log Pre-processing and Management Platform**
+
+- React and Vite frontend development.
+- Dashboard and Log Explorer.
+- Processing Pipeline visualization.
+- Parser Management interface.
+- Designed for backend integration.
+
+### 02. AgroGuard AI
+**Intelligent Crop Planning and Crop Health Monitoring**
+
+- Contribution to the Crop Health Analysis module.
+- React frontend and FastAPI backend architecture.
+- Image validation and crop analysis workflow.
+
+### 03. Java Practice
+
+Java programming fundamentals, coding exercises and problem-solving practice.
+
+---
+
+![Analytics](https://img.shields.io/badge/04-GITHUB_ANALYTICS-17243A?style=for-the-badge)
+
+## GitHub Statistics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=preethi07nagarajan-svg&show_icons=true&hide_border=true&bg_color=0B1220&title_color=8FB4DD&icon_color=6BAA9C&text_color=D6E0EA)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=preethi07nagarajan-svg&layout=compact&hide_border=true&bg_color=0B1220&title_color=8FB4DD&text_color=D6E0EA)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=preethi07nagarajan-svg&hide_border=true&background=0B1220&ring=6BAA9C&fire=8FB4DD&currStreakLabel=8FB4DD&sideLabels=D6E0EA&dates=9AAABD)
+
+</div>
+
+---
+
+![Focus](https://img.shields.io/badge/05-CURRENT_FOCUS-17243A?style=for-the-badge)
+
+## Currently Learning
+
+- Java and Object-Oriented Programming
+- Data Structures and Algorithms
+- Spring Boot and Backend Development
+- Operating Systems
+- Computer Networks
+- System Design Fundamentals
+
+---
+
+![Connect](https://img.shields.io/badge/06-CONNECT-17243A?style=for-the-badge)
+
+## Let's Connect
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-243B55?style=for-the-badge&logo=github)](https://github.com/preethi07nagarajan-svg)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-365F82?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/preethi-webdev/)
+
+**Learning continuously. Building meaningfully. Growing as an engineer.**
+
+</div>
