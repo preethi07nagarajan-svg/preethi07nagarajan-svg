@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Preethi Nagarajan 👋
 
-<!--
-**preethi07nagarajan-svg/preethi07nagarajan-svg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Artificial Intelligence and Data Science Student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Development Engineer (SDE)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👩‍💻 About Me
+- Currently learning Java and Data Structures & Algorithms.
+- Interested in Software Development and Backend Engineering.
+- Practicing problem-solving through LeetCode.
+- Building projects to improve my development skills.
+- Passionate about learning new technologies.
+
+### 🛠️ Technical Skills
+- **Programming:** Java, Python, C, C++
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Backend:** Spring Boot (Learning)
+- **Tools:** Git, GitHub, VS Code
+
+### 🎯 Current Goals
+- Master Data Structures and Algorithms.
+- Strengthen Core Computer Science fundamentals.
+- Build real-world software projects.
+- Become a skilled Software Development Engineer.
+
+### 📫 Connect With Me
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/preethi-webdev?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- GitHub: [My GitHub Profile](https://github.com/preethi07nagarajan-svg)
+
+---
+⭐ Thanks for visiting my profile!
