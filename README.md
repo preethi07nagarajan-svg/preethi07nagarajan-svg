@@ -128,3 +128,6 @@ Currently, I'm focused on:
 **Learning continuously. Building meaningfully. Growing as an engineer.**
 
 </div>
+## 🐍 Contribution Snake
+
+![GitHub Snake Animation](https://raw.githubusercontent.com/preethi07nagarajan-svg/preethi07nagarajan-svg/output/github-snake.svg)
