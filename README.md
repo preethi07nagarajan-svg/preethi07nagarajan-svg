@@ -20,14 +20,16 @@
 
 ## About Me
 
-I'm **Preethi Nagarajan**, a B.Tech Artificial Intelligence and Data Science student passionate about software engineering, problem-solving and backend development.
+I'm Preethi Nagarajan, a B.Tech Artificial Intelligence and Data Science student with a strong interest in software engineering, problem-solving, and backend development.
 
-- Building strong programming fundamentals with Java.
+Currently, I'm focused on:
+
+- Strengthening my programming skills with Java.
 - Practicing Data Structures and Algorithms.
 - Solving coding challenges on LeetCode.
-- Exploring Spring Boot and backend development.
-- Developing practical software projects.
-- Learning system design and core computer science concepts.
+- Learning Spring Boot and backend development.
+- Building practical software projects.
+- Exploring System Design and core Computer Science concepts.
 
 ---
 
@@ -37,9 +39,10 @@ I'm **Preethi Nagarajan**, a B.Tech Artificial Intelligence and Data Science stu
 
 | Area | Technologies |
 |---|---|
-| Programming | Java, Python, C, C++ |
+| Programming | Java, Python, C|
+| Database | SQL |
 | Frontend | HTML, CSS, JavaScript, React |
-| Backend | Spring Boot (Learning), FastAPI |
+| Backend | Spring Boot, FastAPI |
 | Tools | Git, GitHub, VS Code |
 | Core Concepts | OOP, DSA, Problem Solving |
 
@@ -47,28 +50,40 @@ I'm **Preethi Nagarajan**, a B.Tech Artificial Intelligence and Data Science stu
 
 ![Projects](https://img.shields.io/badge/03-SELECTED_PROJECTS-17243A?style=for-the-badge)
 
-## Engineering Projects
+## 🚀 Engineering Projects
 
 ### 01. LogForge
 **Universal Log Pre-processing and Management Platform**
 
-- React and Vite frontend development.
-- Dashboard and Log Explorer.
-- Processing Pipeline visualization.
-- Parser Management interface.
-- Designed for backend integration.
+- Developed the frontend using React and Vite.
+- Built an interactive dashboard and Log Explorer.
+- Designed Processing Pipeline visualizations.
+- Implemented the Parser Management interface.
+- Structured the frontend for backend integration.
 
-### 02. AgroGuard AI
+### 02. AlterIQ
+**Collaborative Software Project**
+
+- Contributed to project development and implementation.
+- Worked on building the project solution.
+- Collaborated with team members.
+- Prepared project documentation and reports.
+
+### 03. AgroGuard AI
 **Intelligent Crop Planning and Crop Health Monitoring**
 
-- Contribution to the Crop Health Analysis module.
-- React frontend and FastAPI backend architecture.
-- Image validation and crop analysis workflow.
+- Contributed to the Crop Health Analysis module.
+- Worked with React frontend and FastAPI backend.
+- Implemented image validation workflows.
+- Contributed to crop health monitoring features.
 
-### 03. Java Practice
+### 04. AI-Based Elephant Detection System
+**Human–Elephant Conflict Prevention and Community Alert System**
 
-Java programming fundamentals, coding exercises and problem-solving practice.
-
+- Explored AI-based elephant detection using camera systems.
+- Worked on a multi-sensor monitoring approach.
+- Designed a real-time community alert concept.
+- Explored Edge AI and hybrid energy solutions.
 ---
 
 ![Analytics](https://img.shields.io/badge/04-GITHUB_ANALYTICS-17243A?style=for-the-badge)
